@@ -23,7 +23,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
 	github.com/hashicorp/vault/api v1.20.0
-	github.com/hashicorp/vault/api/auth/approle v0.10.0
+	github.com/hashicorp/vault/api/auth/approle v0.11.0
 	github.com/karalabe/hid v1.0.0
 	github.com/kr/pretty v0.3.1
 	github.com/prometheus/client_golang v1.23.2
